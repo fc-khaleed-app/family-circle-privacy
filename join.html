@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>انضم لعيلتك على Family Circle</title>
+<style>
+body{margin:0;font-family:system-ui,"Noto Sans Arabic",Arial,sans-serif;background:#0B1437;color:#fff;line-height:1.9}
+main{max-width:560px;margin:0 auto;padding:24px 18px 48px}
+h1{font-size:1.6rem;margin:.2em 0}
+.card{background:#16214f;border-radius:20px;padding:16px 18px;margin:14px 0}
+.code{display:none;text-align:center}
+.code b{display:block;font-size:2rem;letter-spacing:4px;color:#fff;background:#4F46E5;border-radius:14px;padding:8px;margin:8px 0}
+ol{padding-inline-start:1.3em;margin:.3em 0}li{margin:.5em 0}
+a.btn{display:block;text-align:center;background:#4F46E5;color:#fff;text-decoration:none;border-radius:16px;padding:14px;font-weight:700;margin:10px 0}
+small{color:#b8c0e8}
+</style></head><body><main>
+<h1>👨‍👩‍👧 أهلاً بيك في Family Circle</h1>
+<p>تطبيق خاص بعيلتك بس: شات، ألعاب، وذكريات. حد من العيلة بعتلك دعوة، وده شرح التثبيت خطوة بخطوة.</p>
+<div class="card code" id="codeBox"><span>كود الدعوة بتاعك</span><b id="code"></b>
+<a class="btn" id="open" href="#">لو التطبيق متثبت: افتح الدعوة</a></div>
+<div class="card"><h2>خطوات التثبيت (دقيقتين)</h2><ol>
+<li>اللي بعتلك الدعوة هيبعتلك ملف التطبيق. نزّله على موبايلك (أندرويد).</li>
+<li>لو اسم الملف بينتهي بـ <b>.txt</b> غيّره لـ <b>.apk</b>.</li>
+<li>افتح الملف واضغط <b>تثبيت</b>. لو الموبايل سأل عن "مصادر غير معروفة" اضغط <b>سماح</b>. ده طبيعي لأن التطبيق لسه مش على متجر جوجل.</li>
+<li>افتح التطبيق واعمل حساب جديد.</li>
+<li>اختار <b>انضمام بكود دعوة</b> واكتب الكود اللي فوق (أو اللي اتبعتلك).</li>
+</ol></div>
+<div class="card"><h2>أسئلة بسيطة</h2>
+<p><b>التطبيق آمن؟</b> أيوه، خاص بالعيلة ومفيهوش إعلانات. <a style="color:#c4b5fd" href="https://fc-khaleed-app.github.io/family-circle-privacy/">سياسة الخصوصية</a></p>
+<p><b>عندي آيفون؟</b> للأسف النسخة الحالية أندرويد بس.</p>
+<p><b>حاجة مش راضية تشتغل؟</b> قول للي بعتلك الدعوة.</p></div>
+<small>Family Circle</small>
+<script>
+var c=(new URLSearchParams(location.search).get("code")||"").toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,16);
+if(c){document.getElementById("codeBox").style.display="block";document.getElementById("code").textContent=c;document.getElementById("open").href="familycircle://join?code="+c}
+</script></main></body></html>
